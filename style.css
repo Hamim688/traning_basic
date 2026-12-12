@@ -13,3 +13,58 @@ body {
    Kamu bebas menambahkan aturan CSS sendiri di bawah sini
    (Contoh: efek smooth scroll, warna background kustom, dll)
    ========================================================= */
+
+html { scroll-behavior: smooth; }
+
+/* Link navbar: garis bawah oranye pas di-hover */
+.nav-link { border-bottom: 2px solid transparent; padding-bottom: 2px; transition: border-color .2s; }
+.nav-link:hover { border-color: #e85d3a; }
+
+/* Judul tiap section */
+.judul-section { font-size: 1.75rem; font-weight: 800; margin-bottom: 1.5rem; }
+
+/* Tombol */
+.btn-utama, .btn-kedua {
+  display: inline-block; padding: .6rem 1.2rem; border-radius: .6rem;
+  font-size: .9rem; font-weight: 700; border: 2px solid #2b2118;
+  box-shadow: 4px 4px 0 #2b2118; transition: transform .15s, box-shadow .15s;
+}
+.btn-utama { background: #e85d3a; color: #fff; }
+.btn-kedua { background: #fff; color: #2b2118; }
+.btn-utama:hover, .btn-kedua:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #2b2118; }
+
+/* Stiker di foto profil */
+.stiker {
+  background: #fff; border: 2px solid #2b2118; border-radius: 999px;
+  padding: .3rem .8rem; font-size: .8rem; font-weight: 700; box-shadow: 3px 3px 0 #2b2118;
+}
+
+/* Kotak angka di bagian Tentang */
+.kotak-angka {
+  background: #fff; border: 2px solid #2b2118; border-radius: .8rem; padding: 1rem .5rem;
+  display: flex; flex-direction: column;
+}
+.kotak-angka b { font-size: 1.4rem; color: #e85d3a; }
+.kotak-angka span { font-size: .8rem; color: #7a6650; }
+
+/* Kartu pengalaman & project */
+.kartu {
+  background: #fff; border: 2px solid #2b2118; border-radius: .9rem; padding: 1rem 1.1rem;
+  box-shadow: 5px 5px 0 #2b2118; transition: transform .2s, box-shadow .2s;
+}
+.kartu:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 #e85d3a; }
+
+/* Badge skill */
+.badge {
+  background: #fff; border: 2px solid #2b2118; border-radius: 999px;
+  padding: .4rem 1rem; font-size: .875rem; font-weight: 600;
+}
+
+/* Tag kecil di kartu project */
+.tag { background: #fde9c9; border-radius: 999px; padding: .15rem .6rem; font-size: .75rem; font-weight: 600; }
+
+/* Tombol kontak di footer */
+.btn-kontak {
+  border: 2px solid #fff8ec; border-radius: .6rem; padding: .5rem 1rem; transition: background .2s, color .2s;
+}
+.btn-kontak:hover { background: #e85d3a; border-color: #e85d3a; }

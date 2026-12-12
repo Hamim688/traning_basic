@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="DejaVu Sans Mono, monospace">
+  <rect width="400" height="400" fill="#fde9c9"/>
+  <!-- jendela editor -->
+  <rect x="30" y="40" width="340" height="230" rx="12" fill="#2b2118"/>
+  <rect x="30" y="40" width="340" height="30" rx="12" fill="#43352a"/>
+  <rect x="30" y="58" width="340" height="12" fill="#43352a"/>
+  <circle cx="50" cy="55" r="6" fill="#ff5f57"/>
+  <circle cx="70" cy="55" r="6" fill="#febc2e"/>
+  <circle cx="90" cy="55" r="6" fill="#28c840"/>
+  <text x="200" y="60" fill="#d9c49b" font-size="12" text-anchor="middle">makan.js</text>
+  <text x="48" y="100" fill="#e85d3a" font-size="14">const</text>
+  <text x="98" y="100" fill="#fff" font-size="14">menu = tanya(</text>
+  <text x="48" y="122" fill="#a5e075" font-size="14">  "makan apa?"</text>
+  <text x="48" y="144" fill="#fff" font-size="14">);</text>
+  <text x="48" y="178" fill="#e85d3a" font-size="14">if</text>
+  <text x="72" y="178" fill="#fff" font-size="14">(menu ===</text>
+  <text x="48" y="200" fill="#a5e075" font-size="14">  "terserah"</text>
+  <text x="152" y="200" fill="#fff" font-size="14">) {</text>
+  <text x="48" y="222" fill="#fff" font-size="14">  ngambek();</text>
+  <text x="48" y="244" fill="#fff" font-size="14">}</text>
+  <text x="70" y="244" fill="#8a7a66" font-size="12">// selalu true</text>
+  <!-- mangkok mi -->
+  <ellipse cx="290" cy="305" rx="80" ry="14" fill="#c9442a"/>
+  <path d="M210 305 Q210 375 290 375 Q370 375 370 305 Z" fill="#e85d3a"/>
+  <path d="M232 330 Q290 345 348 330" stroke="#fff" stroke-width="5" fill="none" opacity=".6"/>
+  <path d="M235 300 q12 -14 24 0 t24 0 t24 0 t24 0 t24 0" stroke="#ffd27a" stroke-width="6" fill="none"/>
+  <line x1="320" y1="300" x2="372" y2="245" stroke="#7a4a24" stroke-width="6" stroke-linecap="round"/>
+  <line x1="332" y1="302" x2="388" y2="255" stroke="#7a4a24" stroke-width="6" stroke-linecap="round"/>
+  <path d="M262 290 q-8 -14 0 -28" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+  <path d="M282 288 q-8 -14 0 -28" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+  <text x="40" y="345" fill="#2b2118" font-size="22" font-weight="bold" font-family="DejaVu Sans, sans-serif">v1.0</text>
+  <text x="40" y="368" fill="#7a6650" font-size="12" font-family="DejaVu Sans, sans-serif">build: kenyang (gagal)</text>
+</svg>
