@@ -18,3 +18,11 @@ mobileLinks.forEach(function (link) {
 // =========================================================
 // Tulis kode JavaScript tambahan kamu di bawah baris ini
 // =========================================================
+
+// 5. Tahun hak cipta otomatis di footer
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// 6. Tombol alert sapaan di Hero
+document.getElementById("sapaBtn").addEventListener("click", function () {
+  alert("Halo! Makasih udah mampir 👋\nMaaf gak bisa ngobrol lama, mau lanjut tidur siang dulu 😴");
+});
